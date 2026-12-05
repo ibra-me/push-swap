@@ -30,10 +30,12 @@ int main()
     list_add_bottom(&sw.b, new_node(1));
     list_add_bottom(&sw.b, new_node(2));
     list_add_bottom(&sw.b, new_node(3));
-    op_pa(&sw, 1);
+    // op_ra(&sw, 1);
+    op_rr(&sw, 1);
     print_list(&sw.a);
     printf("\n");
     // op_pb(&sw, 1);
+    //op_rrb(&sw, 1);
     print_list(&sw.b);
     list_clear(&sw.a);
     list_clear(&sw.b);
