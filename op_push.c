@@ -1,5 +1,12 @@
 #include "push_swap.h"
 
+static void counterfinal(t_ops *result,int i)
+{
+    if (i == 1)
+        result->pa++;
+    else
+        result->pb++;
+}
 static void *detach_node(t_stack *s)
 {
     t_list  *node;
@@ -46,6 +53,7 @@ void    op_pa(t_pusw *pu, int print)
     if (!node)
         return;
     attach_node(&pu -> a, node);
+    counterfinal(&pu->ops, 0);
     if (print)
         write(1, "pa\n", 3);
 }
@@ -58,6 +66,7 @@ void    op_pb(t_pusw *pu, int print)
     if (!node)
         return ;
     attach_node(&pu -> b, node);
+    counterfinal(&pu->ops, 1);
     if (print)
         write(1, "pb\n", 3);
 }

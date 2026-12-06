@@ -6,7 +6,7 @@
 /*   By: zbijigun <zbijigun@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 17:10:28 by ilachgar          #+#    #+#             */
-/*   Updated: 2026/12/05 16:58:22 by zbijigun         ###   ########.fr       */
+/*   Updated: 2026/12/06 22:52:13 by zbijigun         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,6 +15,7 @@
 
 #include <stdlib.h>
 #include <unistd.h>
+
 
 typedef struct s_list
 {
@@ -49,6 +50,7 @@ typedef struct s_pusw
 {
     t_stack a;
     t_stack b;
+    t_ops ops;
 }   t_pusw;
 static void swap_top_two(t_stack *s);
 void    op_sa(t_pusw *sw, int print);
@@ -62,6 +64,20 @@ void op_rrr(t_pusw *pe, int print);
 void op_ra(t_pusw *pu, int print);
 void tartibi(int i, t_stack *lsta);
 void op_rb(t_pusw *pu, int print);
+void op_sb(t_pusw *pu, int print);
+void op_sa(t_pusw *pu, int print);
+void op_ss(t_pusw *pu, int print);
 void op_rr(t_pusw *pu, int print);
+void benchmark(t_ops *ops);
+void    op_pa(t_pusw *pu, int print);
+void    op_pb(t_pusw *pu, int print);
+void op_ra(t_pusw *pu, int print);
+void op_rb(t_pusw *pu, int print);
+void op_rr(t_pusw *pu, int print);
+void op_rra(t_pusw *pu, int print);
+void op_rrb(t_pusw *pu, int print);
+void op_rrr(t_pusw *pu, int print);
+
+
 
 #endif

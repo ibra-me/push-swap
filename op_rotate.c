@@ -1,5 +1,14 @@
 #include "push_swap.h"
 
+static void counterfinal(t_ops *result,int i)
+{
+    if (i == 2)
+        result->rr++;
+    else if (i == 1)
+        result->rb++;
+    else
+        result->ra++;
+}
 void op_ra(t_pusw *pu, int print)
 {
     t_list *temp;
@@ -16,6 +25,11 @@ void op_ra(t_pusw *pu, int print)
     last->next = temp;
     pu->a.top->prev = temp;
     tartibi(pu->a.size,&pu->a);
+    if (print)
+    {
+        counterfinal(&pu->ops,0);
+        write(1, "ra\n",3);
+    }
 }
 void op_rb(t_pusw *pu, int print)
 {
@@ -33,11 +47,37 @@ void op_rb(t_pusw *pu, int print)
     last->next = temp;
     pu->b.top->prev = temp;
     tartibi(pu->b.size,&pu->b);
+    if (print)
+    {
+        counterfinal(&pu->ops,1);
+        write(1, "rb\n",3);
+    }
 }
 void op_rr(t_pusw *pu, int print)
 {
-    if (pu->a.size<2 && pu->b.size<2)
-        return;
-    op_rb(pu,0);
-    op_ra(pu,0);
+     if (pu->a.size < 2 || pu->b.size < 2)
+    {
+        if (pu->a.size<2 && pu->b.size>=2)
+        {
+            op_rb(pu,0);
+            return;
+        }
+        else if (pu->b.size<2 && pu->a.size>=2)
+        {
+            op_ra(pu,0);
+            return;
+        }
+        else
+            return;
+    }
+    else
+    {
+        op_ra (pu, 0);
+        op_rb (pu, 0);
+    }
+    if (print)
+    {
+        counterfinal(&pu->ops,2);
+        write (1, "ss\n", 3);
+    }
 }
