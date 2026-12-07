@@ -1,5 +1,5 @@
 #include "push_swap.h"
-static void counterfinal(t_ops *result,int i)
+static void counterfinal(t_bench *result,int i)
 {
     if (i == 2)
         result->rrr++;
@@ -41,7 +41,7 @@ void op_rra(t_pusw *pu, int print)
     tartibi(pu->a.size, &pu->a);
     if (print)
     {
-        counterfinal(&pu->ops,0);
+        counterfinal(&pu->bench,0);
         write(1, "rra\n",4);
     }
 }
@@ -65,35 +65,19 @@ void op_rrb(t_pusw *pu, int print)
     tartibi(pu->b.size, &pu->b);
     if (print)
     {
-        counterfinal(&pu->ops,1);
+        counterfinal(&pu->bench,1);
         write(1, "rrb\n",4);
     }
 }
 void op_rrr(t_pusw *pu, int print)
 {
-     if (pu->a.size < 2 || pu->b.size < 2)
-    {
-        if (pu->a.size<2 && pu->b.size>=2)
-        {
-            op_rrb(pu,0);
-            return;
-        }
-        else if (pu->b.size<2 && pu->a.size>=2)
-        {
-            op_rra(pu,0);
-            return;
-        }
-        else
-            return;
-    }
-    else
-    {
-        op_rra (pu, 0);
-        op_rrb (pu, 0);
-    }
+    if (pu->a.size < 2 && pu->b.size < 2)
+        return;
+    op_rrb (pu, 0);
+    op_rra (pu, 0);
     if (print)
     {
-        counterfinal(&pu->ops,2);
+        counterfinal(&pu->bench,2);
         write (1, "rrr\n", 4);
     }
 }
