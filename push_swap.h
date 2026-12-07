@@ -6,7 +6,7 @@
 /*   By: ilachgar <ilachgar@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 17:10:28 by ilachgar          #+#    #+#             */
-/*   Updated: 2026/12/07 12:07:40 by ilachgar         ###   ########.fr       */
+/*   Updated: 2026/12/07 16:33:31 by ilachgar         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -74,6 +74,7 @@ char    **ft_split(const char *s, char c);
 t_list  *new_node(int val);
 void    list_add_bottom(t_stack *s, t_list *new_node);
 void    list_clear(t_stack *s);
+void    set_index(t_stack *a);
 
 //     **** pars ****
 int     pars_flag(t_pusw *ps, int ac, char **av, int *set_index);

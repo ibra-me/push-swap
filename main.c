@@ -19,17 +19,20 @@ void    print_list(t_stack *s)
 int main(int ac, char **av)
 {
     t_pusw sw;
-    int set_index = 0;
+    int set_idx = 0;
 
     sw = (t_pusw){0};
     // sw.b.top = NULL;
     // sw.b.size = 0;
-    if (pars_flag(&sw, ac, av, &set_index) < 0)
+    if (pars_flag(&sw, ac, av, &set_idx) < 0)
         printf("ERROR1\n");
-    if (set_index > ac)
+    if (set_idx > ac)
         return (0);
-    if (pars_numbers(&sw, ac, av, &set_index) < 0)
+    if (pars_numbers(&sw, ac, av, &set_idx) < 0)
         printf("ERROR2\n");
+    
+    set_index(&sw.a);
+    op_sa(&sw.a, 1);
     print_list(&sw.a);
     printf("\n");
     // print_list(&sw.b);
