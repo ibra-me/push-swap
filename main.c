@@ -19,25 +19,23 @@ void    print_list(t_stack *s)
 int main(int ac, char **av)
 {
     t_pusw sw;
-    int set_index = 0;
+    int set_idx = 0;
 
     sw = (t_pusw){0};
     // sw.b.top = NULL;
     // sw.b.size = 0;
-    if (pars_flag(&sw, ac, av, &set_index) < 0)
+    if (pars_flag(&sw, ac, av, &set_idx) < 0)
         printf("ERROR1\n");
-    if (set_index > ac)
+    if (set_idx > ac)
         return (0);
-
-    if (pars_numbers(&sw, ac, av, &set_index) < 0)
+    if (pars_numbers(&sw, ac, av, &set_idx) < 0)
         printf("ERROR2\n");
-    op_sa(&sw,1);
-    op_sa(&sw,1);
-    op_sa(&sw,1);
-
+    // set_index(&sw.a);
+    simpel_algorith_ssa(&sw);
+    //mediumalgorith_bs(&sw);
     print_list(&sw.a);
-    printf("\n");
     benchmark(&sw.bench);
+    printf("\n");
     // print_list(&sw.b);
     list_clear(&sw.a);
     // list_clear(&sw.b);

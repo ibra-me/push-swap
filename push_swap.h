@@ -6,7 +6,7 @@
 /*   By: zbijigun <zbijigun@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 17:10:28 by ilachgar          #+#    #+#             */
-/*   Updated: 2026/12/07 16:56:37 by zbijigun         ###   ########.fr       */
+/*   Updated: 2026/12/08 16:19:35 by zbijigun         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -69,13 +69,13 @@ typedef struct s_pusw
 
 static  void swap_top_two(t_stack *s);
 void    list_add_bottom(t_stack *s, t_list *new_node);
-void tartibi(int i, t_stack *lsta);
 void benchmark(t_bench *ops);
 
 //     **** utils **** 
 int     ft_strcmp (const char *s1, const char *s2);
 int     ft_isdigit (int c);
 char    **ft_split(const char *s, char c);
+void    set_index(t_stack *a);
 
 // *** list functions ***
 void    print_list(t_stack *s);
@@ -98,5 +98,10 @@ void op_rb(t_pusw *pu, int print);
 void op_rr(t_pusw *pu, int print);
 int     ft_strcmp(const char *s1, const char *s2);
 int     ft_isdigit(int c);
+//  *** simple algor ***
+void simpel_algorith_ssa(t_pusw *i);
+
+// **Medium algor ***
+void mediumalgorith_bs(t_pusw *stacks);
 
 #endif

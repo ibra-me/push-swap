@@ -8,20 +8,6 @@ static void counterfinal(t_bench *result,int i)
     else
         result->rra++;
 }
-void tartibi(int i, t_stack *lsta)
-{
-    t_list *temp;
-
-    temp = lsta->top;
-    int r;
-    r = 0;
-    while (r != i)
-    {
-        temp->index = r;
-        temp = temp->next;
-        r++;
-    }
-}
 void op_rra(t_pusw *pu, int print)
 {
     t_list *temp;
@@ -38,7 +24,6 @@ void op_rra(t_pusw *pu, int print)
     temp->next= first;
     temp->prev = last;
     pu->a.top = temp;
-    tartibi(pu->a.size, &pu->a);
     if (print)
     {
         counterfinal(&pu->bench,0);
@@ -62,7 +47,6 @@ void op_rrb(t_pusw *pu, int print)
     temp->next= first;
     temp->prev = last;
     pu->b.top= temp;
-    tartibi(pu->b.size, &pu->b);
     if (print)
     {
         counterfinal(&pu->bench,1);

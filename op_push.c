@@ -33,7 +33,7 @@ static void attach_node(t_stack *s, t_list *node)
     if (!node)
         return ;
     if (s -> size == 0)
-        node = s -> top;
+        s -> top = node;
     else
     {
         node -> next -> prev = s -> top -> prev;
