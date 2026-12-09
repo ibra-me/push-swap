@@ -6,7 +6,7 @@
 /*   By: ilachgar <ilachgar@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 09:18:59 by ilachgar          #+#    #+#             */
-/*   Updated: 2026/12/07 09:19:00 by ilachgar         ###   ########.fr       */
+/*   Updated: 2026/12/09 15:17:29 by ilachgar         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -55,5 +55,8 @@ void    op_ss(t_pusw *sw, int print)
     op_sa (sw, 0);
     op_sb (sw, 0);
     if (print)
+    {
+        
         write (1, "ss\n", 3);
+    }
 }

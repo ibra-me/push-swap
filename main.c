@@ -22,17 +22,25 @@ int main(int ac, char **av)
     int set_idx = 0;
 
     sw = (t_pusw){0};
-    // sw.b.top = NULL;
-    // sw.b.size = 0;
+
     if (pars_flag(&sw, ac, av, &set_idx) < 0)
+    {    
         printf("ERROR1\n");
+        return (0);
+    }
     if (set_idx > ac)
         return (0);
     if (pars_numbers(&sw, ac, av, &set_idx) < 0)
+    { 
         printf("ERROR2\n");
+        return (0);
+    }
+    // list_add_bottom(&sw.b, new_node(8));
+    // list_add_bottom(&sw.b, new_node(9));
+    // set_index(&sw.a);
+    selection_sort(&sw);
     
-    set_index(&sw.a);
-    op_sa(&sw.a, 1);
+    // set_index(&sw.b);
     print_list(&sw.a);
     printf("\n");
     // print_list(&sw.b);

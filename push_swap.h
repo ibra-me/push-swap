@@ -6,7 +6,7 @@
 /*   By: ilachgar <ilachgar@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 17:10:28 by ilachgar          #+#    #+#             */
-/*   Updated: 2026/12/07 16:33:31 by ilachgar         ###   ########.fr       */
+/*   Updated: 2026/12/09 14:46:41 by ilachgar         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -69,6 +69,9 @@ typedef struct s_pusw
 int     ft_strcmp (const char *s1, const char *s2);
 int     ft_isdigit (int c);
 char    **ft_split(const char *s, char c);
+int     is_sorted(t_stack *s);
+int     min_pos(t_stack *s);
+void    top_ra(t_pusw *ps, int pos);
 
 //     **** list ****
 t_list  *new_node(int val);
@@ -86,5 +89,14 @@ void    op_sb(t_pusw *sw, int print);
 void    op_ss(t_pusw *sw, int print);
 void    op_pa(t_pusw *pu, int print);
 void    op_pb(t_pusw *pu, int print);
+void    op_ra(t_pusw *pu, int print);
+void    op_rb(t_pusw *pu, int print);
+void    op_rr(t_pusw *pu, int print);
+void    op_rra(t_pusw *pu, int print);
+void    op_rrb(t_pusw *pu, int print);
+void    op_rrr(t_pusw *pu, int print);
+
+//     **** sorts ****
+void    selection_sort(t_pusw *ps);
 
 #endif

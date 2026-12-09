@@ -6,7 +6,7 @@
 /*   By: ilachgar <ilachgar@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 09:19:02 by ilachgar          #+#    #+#             */
-/*   Updated: 2026/12/07 09:19:03 by ilachgar         ###   ########.fr       */
+/*   Updated: 2026/12/09 10:03:27 by ilachgar         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -38,7 +38,7 @@ static void attach_node(t_stack *s, t_list *node)
     if (!node)
         return ;
     if (s -> size == 0)
-        node = s -> top;
+        s -> top = node;
     else
     {
         node -> next -> prev = s -> top -> prev;
