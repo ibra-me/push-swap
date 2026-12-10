@@ -32,7 +32,8 @@ int main(int ac, char **av)
         printf("ERROR2\n");
     // set_index(&sw.a);
     //simpel_algorith_ssa(&sw);
-    mediumalgorith_bs(&sw);
+    //mediumalgorith_bs(&sw);
+    complex_algo(&sw);
     print_list(&sw.a);
     benchmark(&sw.bench);
     printf("\n");

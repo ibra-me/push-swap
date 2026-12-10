@@ -6,7 +6,7 @@
 /*   By: zbijigun <zbijigun@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 17:10:28 by ilachgar          #+#    #+#             */
-/*   Updated: 2026/12/08 16:19:35 by zbijigun         ###   ########.fr       */
+/*   Updated: 2026/12/10 21:01:08 by zbijigun         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -25,8 +25,6 @@ typedef struct s_list
     struct s_list *next;
     struct s_list *prev;
 }   t_list;
-
-
 
 typedef enum e_strategy 
 {
@@ -103,5 +101,9 @@ void simpel_algorith_ssa(t_pusw *i);
 
 // **Medium algor ***
 void mediumalgorith_bs(t_pusw *stacks);
+
+//**radix or complix algo */
+void complex_algo(t_pusw *stacks);
+
 
 #endif

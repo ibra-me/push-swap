@@ -5,9 +5,7 @@ static int sqrtversion(int n)
     int i;
     i  = 0;
     while (i * i <= n)
-    {
         i++;
-    }
     return (i-1);
 }
 static int	position_of_index(t_stack *stack, int ind)
