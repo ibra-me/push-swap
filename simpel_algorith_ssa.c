@@ -24,20 +24,14 @@ void simpel_algorith_ssa(t_pusw *i)
         position = position_of_index(&i->a, ind);
         if (position <= i->a.size / 2)
         {
-            while (position > 0)
-            {
+            while (position-- > 0)
                 op_ra(i, 1);
-                position--;
-            }
         }
         else
         {
             position = i->a.size - position;
-            while (position > 0)
-            {
+            while (position-- > 0)
                 op_rra(i, 1);
-                position--;
-            }
         }
         op_pb(i, 1);
         ind++;

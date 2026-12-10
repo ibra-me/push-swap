@@ -31,8 +31,8 @@ int main(int ac, char **av)
     if (pars_numbers(&sw, ac, av, &set_idx) < 0)
         printf("ERROR2\n");
     // set_index(&sw.a);
-    simpel_algorith_ssa(&sw);
-    //mediumalgorith_bs(&sw);
+    //simpel_algorith_ssa(&sw);
+    mediumalgorith_bs(&sw);
     print_list(&sw.a);
     benchmark(&sw.bench);
     printf("\n");
