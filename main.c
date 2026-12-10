@@ -38,7 +38,7 @@ int main(int ac, char **av)
     // list_add_bottom(&sw.b, new_node(8));
     // list_add_bottom(&sw.b, new_node(9));
     // set_index(&sw.a);
-    selection_sort(&sw);
+    radix_lsd_sort(&sw);
     
     // set_index(&sw.b);
     print_list(&sw.a);

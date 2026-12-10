@@ -6,7 +6,7 @@
 /*   By: ilachgar <ilachgar@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 17:10:28 by ilachgar          #+#    #+#             */
-/*   Updated: 2026/12/09 14:46:41 by ilachgar         ###   ########.fr       */
+/*   Updated: 2026/12/10 10:51:40 by ilachgar         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -98,5 +98,6 @@ void    op_rrr(t_pusw *pu, int print);
 
 //     **** sorts ****
 void    selection_sort(t_pusw *ps);
+void    radix_lsd_sort(t_pusw *ps);
 
 #endif
