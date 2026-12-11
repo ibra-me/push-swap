@@ -33,7 +33,8 @@ int main(int ac, char **av)
     // set_index(&sw.a);
     //simpel_algorith_ssa(&sw);
     //mediumalgorith_bs(&sw);
-    complex_algo(&sw);
+    //complex_algo(&sw);
+    ft_desorder(&sw);
     print_list(&sw.a);
     benchmark(&sw.bench);
     printf("\n");

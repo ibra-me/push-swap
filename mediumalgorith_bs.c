@@ -65,5 +65,5 @@ void  mediumalgorith_bs(t_pusw *stacks)
         if (i == k)
             k += chunk;
     }
-    send_backnumeros(&stacks);
+    send_backnumeros(stacks);
 }

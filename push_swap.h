@@ -6,7 +6,7 @@
 /*   By: zbijigun <zbijigun@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 17:10:28 by ilachgar          #+#    #+#             */
-/*   Updated: 2026/12/10 21:01:08 by zbijigun         ###   ########.fr       */
+/*   Updated: 2026/12/11 12:46:56 by zbijigun         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -104,6 +104,10 @@ void mediumalgorith_bs(t_pusw *stacks);
 
 //**radix or complix algo */
 void complex_algo(t_pusw *stacks);
+
+//**disorder f */
+void ft_desorder(t_pusw *stacks);
+static void ft_st_name(t_pusw *psu,double diso);
 
 
 #endif
