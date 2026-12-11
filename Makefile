@@ -16,7 +16,11 @@ SRCS = list_manip.c\
 		pars_flag.c\
 		pars_number.c\
 		simple_sort.c\
-		complex_sort.c
+		medium_sort.c\
+		complex_sort.c\
+		print_bench.c\
+		set_strat.c\
+		dis_calcul.c
 
 OBJS = $(SRCS:.c=.o)
 

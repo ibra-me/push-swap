@@ -6,7 +6,7 @@
 /*   By: ilachgar <ilachgar@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 17:10:28 by ilachgar          #+#    #+#             */
-/*   Updated: 2026/12/10 10:51:40 by ilachgar         ###   ########.fr       */
+/*   Updated: 2026/12/11 10:07:06 by ilachgar         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -43,7 +43,7 @@ typedef struct s_bench
 {
     char *strat_name;
     int     active;
-    double disorder;
+    double  disorder;
     int sa;
     int sb;
     int ss;
@@ -72,6 +72,10 @@ char    **ft_split(const char *s, char c);
 int     is_sorted(t_stack *s);
 int     min_pos(t_stack *s);
 void    top_ra(t_pusw *ps, int pos);
+void    benchmark(t_bench *ops);
+void    run_given_strat(t_pusw *ps);
+double  set_disorder(t_pusw *ps);
+
 
 //     **** list ****
 t_list  *new_node(int val);
@@ -98,6 +102,7 @@ void    op_rrr(t_pusw *pu, int print);
 
 //     **** sorts ****
 void    selection_sort(t_pusw *ps);
+void    chunck_base_sort(t_pusw *ps);
 void    radix_lsd_sort(t_pusw *ps);
 
 #endif

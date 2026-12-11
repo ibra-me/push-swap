@@ -6,7 +6,7 @@
 /*   By: ilachgar <ilachgar@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 09:18:59 by ilachgar          #+#    #+#             */
-/*   Updated: 2026/12/09 15:17:29 by ilachgar         ###   ########.fr       */
+/*   Updated: 2026/12/10 11:49:37 by ilachgar         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -36,7 +36,10 @@ void    op_sa(t_pusw *sw, int print)
         return ;
     swap_top_two(&sw -> a);
     if (print)
+    {
+        (sw -> bench.sa)++;
         write (1, "sa\n", 3);
+    }
 }
 
 void    op_sb(t_pusw *sw, int print)
@@ -45,7 +48,10 @@ void    op_sb(t_pusw *sw, int print)
         return ;
     swap_top_two(&sw -> b);
     if (print)
+    {
+        (sw -> bench.sb)++;
         write (1, "sb\n", 3);
+    }
 }
 
 void    op_ss(t_pusw *sw, int print)
@@ -56,7 +62,7 @@ void    op_ss(t_pusw *sw, int print)
     op_sb (sw, 0);
     if (print)
     {
-        
+        (sw -> bench.ss)++;   
         write (1, "ss\n", 3);
     }
 }

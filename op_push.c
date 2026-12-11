@@ -6,7 +6,7 @@
 /*   By: ilachgar <ilachgar@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 09:19:02 by ilachgar          #+#    #+#             */
-/*   Updated: 2026/12/09 10:03:27 by ilachgar         ###   ########.fr       */
+/*   Updated: 2026/12/11 10:11:28 by ilachgar         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -59,7 +59,10 @@ void    op_pa(t_pusw *pu, int print)
         return;
     attach_node(&pu -> a, node);
     if (print)
+    {
+        (pu->bench.pa)++;
         write(1, "pa\n", 3);
+    }
 }
 
 void    op_pb(t_pusw *pu, int print)
@@ -71,5 +74,8 @@ void    op_pb(t_pusw *pu, int print)
         return ;
     attach_node(&pu -> b, node);
     if (print)
+    {
+        (pu->bench.pb)++;
         write(1, "pb\n", 3);
+    }
 }

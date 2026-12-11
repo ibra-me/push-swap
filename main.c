@@ -38,11 +38,11 @@ int main(int ac, char **av)
     // list_add_bottom(&sw.b, new_node(8));
     // list_add_bottom(&sw.b, new_node(9));
     // set_index(&sw.a);
-    radix_lsd_sort(&sw);
+    run_given_strat(&sw);
     
     // set_index(&sw.b);
     print_list(&sw.a);
-    printf("\n");
+    benchmark(&sw.bench);
     // print_list(&sw.b);
     list_clear(&sw.a);
     // list_clear(&sw.b);
