@@ -3,7 +3,7 @@
 
 static int ft_putchar(int c)
 {
-    return (write(1, &c, 1));
+    return (write(2, &c, 1));
 }
 static int ft_puts(char *str)
 {
@@ -100,8 +100,7 @@ void benchmark(t_bench *ops)
 {
     if (ops->active == 1)
     {
-         printf("[banch] disorder: %.2f%% \n",ops->disorder);
-        ft_printf("[banch] disorder: %f \n",ops->disorder);
+        ft_printf("[banch] disorder: %f%% \n",ops->disorder);
         ft_printf("[banch] strategy: %s \n",ops->strat_name);
         ft_printf("[banch] total_ops: %d \n",ops->sa + ops->sb+ ops->ss +ops->pa + ops->pb + ops->ra + ops->rb + ops->rr + ops->rra + ops->rrb + ops->rrr);
         ft_printf("[banch] ra: %d rb: %d rr: %d rra: %d rrb: %d rrr: %d \n",ops->ra, ops->rb,ops->rr, ops->rra ,ops->rrb ,ops->rrr);

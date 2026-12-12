@@ -6,7 +6,7 @@
 /*   By: zbijigun <zbijigun@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 17:10:28 by ilachgar          #+#    #+#             */
-/*   Updated: 2026/12/11 23:33:49 by zbijigun         ###   ########.fr       */
+/*   Updated: 2026/12/12 01:18:58 by zbijigun         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -116,5 +116,6 @@ static int ft_printd(int nume);
 static int ft_checkflags(const char format, va_list p);
 int ft_printf(const char *format,...);
 int ft_printfloat(double numb);
+static int ft_printfirstint(long numb);
 
 #endif
