@@ -6,7 +6,7 @@
 /*   By: zbijigun <zbijigun@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 17:10:28 by ilachgar          #+#    #+#             */
-/*   Updated: 2026/12/11 12:46:56 by zbijigun         ###   ########.fr       */
+/*   Updated: 2026/12/11 23:33:49 by zbijigun         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,7 +16,7 @@
 #include <stdlib.h>
 #include <unistd.h>
 #include <limits.h>
-
+#include <stdarg.h>
 
 typedef struct s_list
 {
@@ -109,5 +109,12 @@ void complex_algo(t_pusw *stacks);
 void ft_desorder(t_pusw *stacks);
 static void ft_st_name(t_pusw *psu,double diso);
 
+//**bench */
+static int ft_putchar(int c);
+static int ft_puts(char *str);
+static int ft_printd(int nume);
+static int ft_checkflags(const char format, va_list p);
+int ft_printf(const char *format,...);
+int ft_printfloat(double numb);
 
 #endif

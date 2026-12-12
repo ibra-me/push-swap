@@ -55,13 +55,13 @@ static void ft_st_name(t_pusw *psu,double diso)
     else if (diso >= 0.2 && diso <= 0.5)
     {
         psu->bench.disorder = diso;
-        psu->bench.strat_name = "Medium / O(nsqrtn)";
+        psu->bench.strat_name = "Medium / O(n√n)";
         mediumalgorith_bs(psu);
     }
     else
     {
         psu->bench.disorder = diso;
-        psu->bench.strat_name = "Complex / O(nlogn)";
+        psu->bench.strat_name = "Complex / O(n log n)";
         complex_algo(psu);
 
     }
