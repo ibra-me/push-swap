@@ -6,7 +6,7 @@
 /*   By: ilachgar <ilachgar@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 17:10:28 by ilachgar          #+#    #+#             */
-/*   Updated: 2026/12/11 10:07:06 by ilachgar         ###   ########.fr       */
+/*   Updated: 2026/12/12 09:29:12 by ilachgar         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -68,6 +68,7 @@ typedef struct s_pusw
 //     **** utils **** 
 int     ft_strcmp (const char *s1, const char *s2);
 int     ft_isdigit (int c);
+void    ft_bzero(void *s, size_t n);
 char    **ft_split(const char *s, char c);
 int     is_sorted(t_stack *s);
 int     min_pos(t_stack *s);

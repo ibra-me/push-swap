@@ -21,30 +21,23 @@ int main(int ac, char **av)
     t_pusw sw;
     int set_idx = 0;
 
-    sw = (t_pusw){0};
-
+    ft_bzero(&sw, sizeof(t_pusw));
     if (pars_flag(&sw, ac, av, &set_idx) < 0)
     {    
-        printf("ERROR1\n");
+        printf("ERROR\n");
         return (0);
     }
     if (set_idx > ac)
         return (0);
     if (pars_numbers(&sw, ac, av, &set_idx) < 0)
     { 
-        printf("ERROR2\n");
+        printf("ERROR\n");
         return (0);
     }
-    // list_add_bottom(&sw.b, new_node(8));
-    // list_add_bottom(&sw.b, new_node(9));
-    // set_index(&sw.a);
     run_given_strat(&sw);
-    
-    // set_index(&sw.b);
     print_list(&sw.a);
     benchmark(&sw.bench);
-    // print_list(&sw.b);
     list_clear(&sw.a);
-    // list_clear(&sw.b);
+    list_clear(&sw.b);
     return (0);
 }

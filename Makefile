@@ -20,7 +20,8 @@ SRCS = list_manip.c\
 		complex_sort.c\
 		print_bench.c\
 		set_strat.c\
-		dis_calcul.c
+		dis_calcul.c\
+		main.c
 
 OBJS = $(SRCS:.c=.o)
 

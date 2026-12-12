@@ -6,7 +6,7 @@
 /*   By: ilachgar <ilachgar@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 09:18:51 by ilachgar          #+#    #+#             */
-/*   Updated: 2026/12/07 09:18:52 by ilachgar         ###   ########.fr       */
+/*   Updated: 2026/12/12 09:32:43 by ilachgar         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -33,4 +33,18 @@ int     ft_isdigit(int c)
     if (c >= '0' && c <= '9')
         return (1);
     return (0);
+}
+
+void    ft_bzero(void *s, size_t n)
+{
+    size_t     i;
+    char    *str;
+
+    i = 0;
+    str = (char *)s;
+    while(i < n)
+    {
+        str[i] = 0;
+        i++;
+    }
 }
