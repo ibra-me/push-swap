@@ -6,7 +6,7 @@
 /*   By: ilachgar <ilachgar@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 17:10:28 by ilachgar          #+#    #+#             */
-/*   Updated: 2026/12/12 09:29:12 by ilachgar         ###   ########.fr       */
+/*   Updated: 2026/12/15 09:10:53 by ilachgar         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,6 +16,7 @@
 #include <stdlib.h>
 #include <unistd.h>
 #include <limits.h>
+#include <stdarg.h>
 
 typedef enum e_strategy 
 {
@@ -106,4 +107,10 @@ void    selection_sort(t_pusw *ps);
 void    chunck_base_sort(t_pusw *ps);
 void    radix_lsd_sort(t_pusw *ps);
 
+//     **** ft_printf ****
+int	    ft_putstr(char *s);
+int     ft_putnbr(int n);
+int     ft_putfloat(double nbr);
+int	    ft_putchar(int c);
+int     ft_printf(const char *format, ...);
 #endif

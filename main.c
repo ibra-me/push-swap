@@ -10,7 +10,7 @@ void    print_list(t_stack *s)
     i = 0;
     while (i < s -> size)
     {
-        printf ("value = %d | index = %d | next = %d | prev = %d || size = %d\n", curr -> value, curr -> index, curr -> next -> value, curr -> prev -> value, s -> size);
+        ft_printf ("value = %d | index = %d | next = %d | prev = %d || size = %d\n", curr -> value, curr -> index, curr -> next -> value, curr -> prev -> value, s -> size);
         curr = curr -> next;
         i++;
     }
@@ -24,14 +24,14 @@ int main(int ac, char **av)
     ft_bzero(&sw, sizeof(t_pusw));
     if (pars_flag(&sw, ac, av, &set_idx) < 0)
     {    
-        printf("ERROR\n");
+        printf("ERRORf\n");
         return (0);
     }
     if (set_idx > ac)
         return (0);
     if (pars_numbers(&sw, ac, av, &set_idx) < 0)
     { 
-        printf("ERROR\n");
+        printf("ERRORn\n");
         return (0);
     }
     run_given_strat(&sw);

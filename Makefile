@@ -21,6 +21,11 @@ SRCS = list_manip.c\
 		print_bench.c\
 		set_strat.c\
 		dis_calcul.c\
+		ft_putchar.c\
+		ft_putnbr.c\
+		ft_putstr.c\
+		ft_putfloat.c\
+		ft_printf.c\
 		main.c
 
 OBJS = $(SRCS:.c=.o)
