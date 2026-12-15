@@ -6,13 +6,13 @@
 /*   By: ilachgar <ilachgar@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/10 10:01:22 by ilachgar          #+#    #+#             */
-/*   Updated: 2026/12/15 09:07:24 by ilachgar         ###   ########.fr       */
+/*   Updated: 2026/12/15 14:38:14 by ilachgar         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-static int	print_digit(long nbr)
+static int	print_digit(long nbr, int fd)
 {
 	char	digit[10];
 	int		count;
@@ -29,14 +29,14 @@ static int	print_digit(long nbr)
 	count = 0;
 	while (len > 0)
 	{
-		if (write(1, &digit[--len], 1) == -1)
+		if (write(fd, &digit[--len], 1) == -1)
 			return (-1);
 		count++;
 	}
 	return (count);
 }
 
-int	ft_putnbr(int n)
+int	ft_putnbr(int n, int fd)
 {
 	int		ret;
 	long	nb;
@@ -45,13 +45,13 @@ int	ft_putnbr(int n)
 	ret = 0;
 	if (nb < 0)
 	{
-		if (write(1, "-", 1) == -1)
+		if (write(fd, "-", 1) == -1)
 			return (-1);
 		nb = -nb;
 	}
 	if (nb >= 0)
 	{
-		ret = print_digit(nb);
+		ret = print_digit(nb, fd);
 		if (ret == -1)
 			return (-1);
 	}

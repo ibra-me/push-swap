@@ -6,7 +6,7 @@
 /*   By: ilachgar <ilachgar@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 17:10:28 by ilachgar          #+#    #+#             */
-/*   Updated: 2026/12/15 09:41:16 by ilachgar         ###   ########.fr       */
+/*   Updated: 2026/12/15 14:43:50 by ilachgar         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -109,9 +109,9 @@ void    chunck_base_sort(t_pusw *ps);
 void    radix_lsd_sort(t_pusw *ps);
 
 //     **** ft_printf ****
-int	    ft_putstr(char *s);
-int     ft_putnbr(int n);
-int     ft_putfloat(double nbr);
-int	    ft_putchar(int c);
-int     ft_printf(const char *format, ...);
+int	    ft_putstr(char *s, int fd);
+int     ft_putnbr(int n, int fd);
+int     ft_putfloat(double nbr, int fd);
+int	    ft_putchar(int c, int fd);
+int     ft_printf(int fd, const char *format, ...);
 #endif

@@ -6,24 +6,24 @@
 /*   By: ilachgar <ilachgar@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/05 14:50:23 by ilachgar          #+#    #+#             */
-/*   Updated: 2026/12/15 09:07:02 by ilachgar         ###   ########.fr       */
+/*   Updated: 2026/12/15 14:44:58 by ilachgar         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-static int	print_args(const char *format, va_list args, int i)
+static int	print_args(int fd, const char *format, va_list args, int i)
 {
 	if (format[i + 1] == '%')
-		return (ft_putchar(format[i + 1]));
+		return (ft_putchar(format[i + 1], fd));
 	else if (format[i + 1] == 'c')
-		return (ft_putchar(va_arg(args, int)));
+		return (ft_putchar(va_arg(args, int), fd));
 	else if (format[i + 1] == 's')
-		return (ft_putstr(va_arg(args, char *)));
+		return (ft_putstr(va_arg(args, char *), fd));
 	else if (format[i + 1] == 'd' || format[i + 1] == 'i')
-		return (ft_putnbr(va_arg(args, int)));
+		return (ft_putnbr(va_arg(args, int), fd));
 	else if (format[i + 1] == 'f')
-		return (ft_putfloat(va_arg(args, double)));
+		return (ft_putfloat(va_arg(args, double), fd));
 	return (-1);
 }
 
@@ -41,7 +41,7 @@ static int	ft_strchr(const char *s, int c)
 	return (0);
 }
 
-static int	format_handler(const char *format, va_list args, int *i)
+static int	format_handler(const char *format, va_list args, int *i, int fd)
 {
 	int	ret;
 
@@ -50,16 +50,16 @@ static int	format_handler(const char *format, va_list args, int *i)
 		return (-1);
 	if (format[*i] == '%' && ft_strchr("csdif%", format[*i + 1]))
 	{
-		ret += print_args(format, args, *i);
+		ret += print_args(fd, format, args, *i);
 		(*i) += 2;
 		return (ret);
 	}
-	ret += ft_putchar(format[*i]);
+	ret += ft_putchar(format[*i], fd);
 	(*i)++;
 	return (ret);
 }
 
-int	ft_printf(const char *format, ...)
+int	ft_printf(int fd, const char *format, ...)
 {
 	va_list	args;
 	int		i;
@@ -74,7 +74,7 @@ int	ft_printf(const char *format, ...)
 	ret = 0;
 	while (format[i])
 	{
-		ret = format_handler(format, args, &i);
+		ret = format_handler(format, args, &i, fd);
 		if (ret == -1)
 		{
 			va_end(args);

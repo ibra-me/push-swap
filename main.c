@@ -10,7 +10,7 @@ void    print_list(t_stack *s)
     i = 0;
     while (i < s -> size)
     {
-        ft_printf ("value = %d | index = %d | next = %d | prev = %d || size = %d\n", curr -> value, curr -> index, curr -> next -> value, curr -> prev -> value, s -> size);
+        printf ("value = %d | index = %d | next = %d | prev = %d || size = %d\n", curr -> value, curr -> index, curr -> next -> value, curr -> prev -> value, s -> size);
         curr = curr -> next;
         i++;
     }

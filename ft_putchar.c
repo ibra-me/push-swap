@@ -6,13 +6,13 @@
 /*   By: ilachgar <ilachgar@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/07 09:25:50 by ilachgar          #+#    #+#             */
-/*   Updated: 2026/12/15 09:07:16 by ilachgar         ###   ########.fr       */
+/*   Updated: 2026/12/15 14:33:51 by ilachgar         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-int	ft_putchar(int c)
+int	ft_putchar(int c, int fd)
 {
-	return (write(1, &c, 1));
+	return (write(fd, &c, 1));
 }

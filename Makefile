@@ -38,7 +38,7 @@ RM = rm -f
 all : $(NAME)
 
 $(NAME) : $(OBJS)
-	$(AR) $(NAME) $(OBJS)
+	$(CC) $(CFLAGS) -o $(NAME) $(OBJS)
 
 %.o : %.c push_swap.h
 	$(CC) $(CFLAGS) -c $< -o $@
