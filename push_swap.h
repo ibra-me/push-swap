@@ -6,7 +6,7 @@
 /*   By: ilachgar <ilachgar@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 17:10:28 by ilachgar          #+#    #+#             */
-/*   Updated: 2026/12/15 09:10:53 by ilachgar         ###   ########.fr       */
+/*   Updated: 2026/12/15 09:41:16 by ilachgar         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -78,7 +78,6 @@ void    benchmark(t_bench *ops);
 void    run_given_strat(t_pusw *ps);
 double  set_disorder(t_pusw *ps);
 
-
 //     **** list ****
 t_list  *new_node(int val);
 void    list_add_bottom(t_stack *s, t_list *new_node);
@@ -103,6 +102,8 @@ void    op_rrb(t_pusw *pu, int print);
 void    op_rrr(t_pusw *pu, int print);
 
 //     **** sorts ****
+void    size_three(t_pusw *ps);
+void    size_five(t_pusw *ps);
 void    selection_sort(t_pusw *ps);
 void    chunck_base_sort(t_pusw *ps);
 void    radix_lsd_sort(t_pusw *ps);

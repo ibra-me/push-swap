@@ -6,7 +6,7 @@
 /*   By: ilachgar <ilachgar@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 18:05:00 by ilachgar          #+#    #+#             */
-/*   Updated: 2026/12/14 14:05:37 by ilachgar         ###   ########.fr       */
+/*   Updated: 2026/12/15 11:20:08 by ilachgar         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -63,6 +63,7 @@ void  chunck_base_sort(t_pusw *ps)
     int k;
     int chunk;
     int i = 0;
+    
     k = sqrtversion(ps->a.size);
     chunk = k;
     set_index(&ps->a);

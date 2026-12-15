@@ -20,6 +20,7 @@ SRCS = list_manip.c\
 		complex_sort.c\
 		print_bench.c\
 		set_strat.c\
+		three_five.c\
 		dis_calcul.c\
 		ft_putchar.c\
 		ft_putnbr.c\

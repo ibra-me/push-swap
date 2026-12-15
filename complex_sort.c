@@ -6,7 +6,7 @@
 /*   By: ilachgar <ilachgar@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 09:02:46 by ilachgar          #+#    #+#             */
-/*   Updated: 2026/12/14 09:35:40 by ilachgar         ###   ########.fr       */
+/*   Updated: 2026/12/15 09:50:44 by ilachgar         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -51,6 +51,13 @@ void    radix_lsd_sort(t_pusw *ps)
     if (is_sorted(&ps -> a)) 
         return ;
     size = ps -> a.size;
+    if (size == 3 || size == 5)
+    {
+        if(size == 3)
+            size_three(ps);
+        size_five(ps);
+        return ;
+    }
     max_bits = max_bit(size);
     bit = 0;
     while (bit < max_bits)
