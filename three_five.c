@@ -6,7 +6,7 @@
 /*   By: ilachgar <ilachgar@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/15 09:34:46 by ilachgar          #+#    #+#             */
-/*   Updated: 2026/12/15 10:14:49 by ilachgar         ###   ########.fr       */
+/*   Updated: 2026/12/16 15:11:21 by ilachgar         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -41,4 +41,15 @@ void    size_five(t_pusw *ps)
     }
     size_three(ps);
     op_pa(ps, 1);
+}
+
+void   sort_small(t_pusw *ps)
+{
+    if(ps->a.size == 3)
+    {
+        size_three(ps);
+        return ;
+    }
+    size_five(ps);
+    return ;
 }

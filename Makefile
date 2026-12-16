@@ -31,8 +31,6 @@ SRCS = list_manip.c\
 
 OBJS = $(SRCS:.c=.o)
 
-AR = ar rcs
-
 RM = rm -f
 
 all : $(NAME)
