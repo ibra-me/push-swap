@@ -1,5 +1,22 @@
+<<<<<<< HEAD
 #include "push_swap.h"
 #include <stdio.h>
+=======
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   op_rotate.c                                        :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: ilachgar <ilachgar@student.1337.ma>        +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/12/09 08:55:52 by ilachgar          #+#    #+#             */
+/*   Updated: 2026/12/10 11:56:35 by ilachgar         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
+#include "push_swap.h"
+
+>>>>>>> ibra
 static void counterfinal(t_bench *result,int i)
 {
     if (i == 2)
@@ -16,7 +33,10 @@ void op_ra(t_pusw *pu, int print)
 
     if (pu->a.size < 2)
         return;
+<<<<<<< HEAD
     
+=======
+>>>>>>> ibra
     temp = pu->a.top;
     last = pu->a.top->prev;
     pu->a.top = temp->next;
@@ -78,4 +98,8 @@ void op_rr(t_pusw *pu, int print)
         counterfinal(&pu->bench,2);
         write (1, "ss\n", 3);
     }
+<<<<<<< HEAD
 }
+=======
+}
+>>>>>>> ibra

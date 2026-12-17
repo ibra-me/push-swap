@@ -3,10 +3,17 @@
 /*                                                        :::      ::::::::   */
 /*   ps_utils2.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
+<<<<<<< HEAD
 /*   By: zbijigun <zbijigun@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 09:18:45 by ilachgar          #+#    #+#             */
 /*   Updated: 2026/12/07 20:48:47 by zbijigun         ###   ########.fr       */
+=======
+/*   By: ilachgar <ilachgar@student.1337.ma>        +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/12/07 09:18:45 by ilachgar          #+#    #+#             */
+/*   Updated: 2026/12/07 16:42:51 by ilachgar         ###   ########.fr       */
+>>>>>>> ibra
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -99,4 +106,8 @@ char    **ft_split(const char *s, char c)
     }
     arr[j] = NULL;
     return (arr);
+<<<<<<< HEAD
 }
+=======
+}
+>>>>>>> ibra

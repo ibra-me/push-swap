@@ -3,10 +3,17 @@
 /*                                                        :::      ::::::::   */
 /*   pars_number.c                                      :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
+<<<<<<< HEAD
 /*   By: zbijigun <zbijigun@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 09:38:04 by ilachgar          #+#    #+#             */
 /*   Updated: 2026/12/07 16:54:32 by zbijigun         ###   ########.fr       */
+=======
+/*   By: ilachgar <ilachgar@student.1337.ma>        +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/12/07 09:38:04 by ilachgar          #+#    #+#             */
+/*   Updated: 2026/12/07 14:27:04 by ilachgar         ###   ########.fr       */
+>>>>>>> ibra
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -96,4 +103,9 @@ int     pars_numbers(t_pusw *ps, int ac, char **av, int *set_index)
         (*set_index)++;
     }
     return (0);
+<<<<<<< HEAD
 }
+=======
+}
+
+>>>>>>> ibra

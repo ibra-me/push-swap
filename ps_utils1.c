@@ -3,10 +3,17 @@
 /*                                                        :::      ::::::::   */
 /*   ps_utils1.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
+<<<<<<< HEAD
 /*   By: zbijigun <zbijigun@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 09:18:51 by ilachgar          #+#    #+#             */
 /*   Updated: 2026/12/07 16:35:42 by zbijigun         ###   ########.fr       */
+=======
+/*   By: ilachgar <ilachgar@student.1337.ma>        +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/12/07 09:18:51 by ilachgar          #+#    #+#             */
+/*   Updated: 2026/12/14 09:41:38 by ilachgar         ###   ########.fr       */
+>>>>>>> ibra
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -33,4 +40,22 @@ int     ft_isdigit(int c)
     if (c >= '0' && c <= '9')
         return (1);
     return (0);
+<<<<<<< HEAD
 }
+=======
+}
+
+void    ft_bzero(void *s, size_t n)
+{
+    size_t     i;
+    char    *str;
+
+    i = 0;
+    str = (char *)s;
+    while(i < n)
+    {
+        str[i] = 0;
+        i++;
+    }
+}
+>>>>>>> ibra

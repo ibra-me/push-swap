@@ -1,5 +1,23 @@
+<<<<<<< HEAD
 #include "push_swap.h"
 static void counterfinal(t_bench *result,int i)
+=======
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   op_reverse_rotate.c                                :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: zbijigun <zbijigun@student.1337.ma>        +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/12/09 12:04:22 by ilachgar          #+#    #+#             */
+/*   Updated: 2026/12/16 09:20:45 by zbijigun         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
+#include "push_swap.h"
+
+static void counterfinal(t_bench *result, int i)
+>>>>>>> ibra
 {
     if (i == 2)
         result->rrr++;
@@ -8,6 +26,10 @@ static void counterfinal(t_bench *result,int i)
     else
         result->rra++;
 }
+<<<<<<< HEAD
+=======
+
+>>>>>>> ibra
 void op_rra(t_pusw *pu, int print)
 {
     t_list *temp;
@@ -53,6 +75,10 @@ void op_rrb(t_pusw *pu, int print)
         write(1, "rrb\n",4);
     }
 }
+<<<<<<< HEAD
+=======
+
+>>>>>>> ibra
 void op_rrr(t_pusw *pu, int print)
 {
     if (pu->a.size < 2 && pu->b.size < 2)

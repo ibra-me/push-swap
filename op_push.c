@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 #include "push_swap.h"
 
 static void counterfinal(t_bench *result,int i)
@@ -7,6 +8,22 @@ static void counterfinal(t_bench *result,int i)
     else
         result->pb++;
 }
+=======
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   op_push.c                                          :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: zbijigun <zbijigun@student.1337.ma>        +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/12/07 09:19:02 by ilachgar          #+#    #+#             */
+/*   Updated: 2026/12/16 09:42:34 by zbijigun         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
+#include "push_swap.h"
+
+>>>>>>> ibra
 static void *detach_node(t_stack *s)
 {
     t_list  *node;
@@ -53,9 +70,17 @@ void    op_pa(t_pusw *pu, int print)
     if (!node)
         return;
     attach_node(&pu -> a, node);
+<<<<<<< HEAD
     counterfinal(&pu->bench, 0);
     if (print)
         write(1, "pa\n", 3);
+=======
+    if (print)
+    {
+        (pu->bench.pa)++;
+        write(1, "pa\n", 3);
+    }
+>>>>>>> ibra
 }
 
 void    op_pb(t_pusw *pu, int print)
@@ -66,7 +91,15 @@ void    op_pb(t_pusw *pu, int print)
     if (!node)
         return ;
     attach_node(&pu -> b, node);
+<<<<<<< HEAD
     counterfinal(&pu->bench, 1);
     if (print)
         write(1, "pb\n", 3);
+=======
+    if (print)
+    {
+        (pu->bench.pb)++;
+        write(1, "pb\n", 3);
+    }
+>>>>>>> ibra
 }

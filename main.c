@@ -21,6 +21,7 @@ int main(int ac, char **av)
     t_pusw sw;
     int set_idx = 0;
 
+<<<<<<< HEAD
     sw = (t_pusw){0};
     // sw.b.top = NULL;
     // sw.b.size = 0;
@@ -41,5 +42,28 @@ int main(int ac, char **av)
     // print_list(&sw.b);
     list_clear(&sw.a);
     // list_clear(&sw.b);
+=======
+    ft_bzero(&sw, sizeof(t_pusw));
+    if (pars_flag(&sw, ac, av, &set_idx) < 0)
+    {    
+        write(2,"ERRORf",7);
+        write(2,"\n",2);
+        return (0);
+    }
+    if (set_idx > ac)
+        return (0);
+    if (pars_numbers(&sw, ac, av, &set_idx) < 0)
+    { 
+        write(2,"ERRORn",7);
+        write(2,"\n",2);
+        return (0);
+    }
+    
+    run_given_strat(&sw);
+    print_list(&sw.a);
+    benchmark(&sw.bench);
+    list_clear(&sw.a);
+    list_clear(&sw.b);
+>>>>>>> ibra
     return (0);
 }
