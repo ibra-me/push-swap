@@ -27,7 +27,7 @@ SRCS = list_manip.c\
 		ft_putstr.c\
 		ft_putfloat.c\
 		ft_printf.c\
-		main.c
+		main.c\
 
 OBJS = $(SRCS:.c=.o)
 

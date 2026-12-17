@@ -24,16 +24,19 @@ int main(int ac, char **av)
     ft_bzero(&sw, sizeof(t_pusw));
     if (pars_flag(&sw, ac, av, &set_idx) < 0)
     {    
-        printf("ERRORf\n");
+        write(2,"ERRORf",7);
+        write(2,"\n",2);
         return (0);
     }
     if (set_idx > ac)
         return (0);
     if (pars_numbers(&sw, ac, av, &set_idx) < 0)
     { 
-        printf("ERRORn\n");
+        write(2,"ERRORn",7);
+        write(2,"\n",2);
         return (0);
     }
+    
     run_given_strat(&sw);
     print_list(&sw.a);
     benchmark(&sw.bench);
