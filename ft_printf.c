@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_printf.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: ilachgar <ilachgar@student.1337.ma>        +#+  +:+       +#+        */
+/*   By: zbijigun <zbijigun@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/05 14:50:23 by ilachgar          #+#    #+#             */
-/*   Updated: 2026/12/15 14:44:58 by ilachgar         ###   ########.fr       */
+/*   Updated: 2026/12/17 17:33:45 by zbijigun         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -66,7 +66,7 @@ int	ft_printf(int fd, const char *format, ...)
 	int		j;
 	int		ret;
 
-	if (!format )
+	if (!format)
 		return (-1);
 	va_start (args, format);
 	i = 0;
