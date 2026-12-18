@@ -6,7 +6,7 @@
 /*   By: ilachgar <ilachgar@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 09:38:04 by ilachgar          #+#    #+#             */
-/*   Updated: 2026/12/07 14:27:04 by ilachgar         ###   ########.fr       */
+/*   Updated: 2026/12/18 16:40:57 by ilachgar         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -49,7 +49,7 @@ static int     ft_atoi(const char *s, int *res)
         if (!ft_isdigit(s[i]))
             return (0);
         n = n * 10 + (s[i] - '0');
-        if ((sign == 1 && n > INT_MAX) || (sign == -1 && -n < INT_MIN))
+        if ((sign == 1 && n > 2147483647) || (sign == -1 && -n < -2147483648))
             return (0);
         i++;
     }
@@ -57,7 +57,7 @@ static int     ft_atoi(const char *s, int *res)
     return(1); 
 }
 
-static int free_arr(char **arr)
+static int free_arr(char **arr, t_pusw *ps, int j)
 {
     int     i;
 
@@ -70,6 +70,8 @@ static int free_arr(char **arr)
         i++;
     }
     free(arr);
+    if (j == 1)
+        ft_error(ps);
     return(-1);
 }
 
@@ -83,16 +85,16 @@ int     pars_numbers(t_pusw *ps, int ac, char **av, int *set_index)
     {
         arr = ft_split(av[*set_index], ' ');
         if (!arr || !arr[0])
-            return (free_arr(arr));
+            return (free_arr(arr, ps, 1));
         i = 0;
         while (arr[i])
         {
             if (!ft_atoi(arr[i], &val) || is_dup(&ps -> a, val))
-                return (free_arr(arr));
+                return (free_arr(arr, ps, 1));
             list_add_bottom(&ps -> a, new_node(val));
             i++;
         }
-        free_arr(arr);
+        free_arr(arr, ps, 0);
         (*set_index)++;
     }
     return (0);

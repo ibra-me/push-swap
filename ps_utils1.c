@@ -6,7 +6,7 @@
 /*   By: ilachgar <ilachgar@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 09:18:51 by ilachgar          #+#    #+#             */
-/*   Updated: 2026/12/14 09:41:38 by ilachgar         ###   ########.fr       */
+/*   Updated: 2026/12/18 14:39:52 by ilachgar         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -47,4 +47,15 @@ void    ft_bzero(void *s, size_t n)
         str[i] = 0;
         i++;
     }
+}
+
+void    ft_error(t_pusw *ps)
+{
+    if (ps)
+    {
+        list_clear (&ps->a);
+        list_clear (&ps->a);
+    }
+    write (2, "Error\n", 7);
+    exit (1);
 }

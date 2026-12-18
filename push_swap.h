@@ -6,7 +6,7 @@
 /*   By: ilachgar <ilachgar@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 17:10:28 by ilachgar          #+#    #+#             */
-/*   Updated: 2026/12/16 15:12:38 by ilachgar         ###   ########.fr       */
+/*   Updated: 2026/12/18 15:03:43 by ilachgar         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,7 +15,6 @@
 
 #include <stdlib.h>
 #include <unistd.h>
-#include <limits.h>
 #include <stdarg.h>
 
 typedef enum e_strategy 
@@ -77,6 +76,7 @@ void    top_ra(t_pusw *ps, int pos);
 void    benchmark(t_bench *ops);
 void    run_given_strat(t_pusw *ps);
 double  set_disorder(t_pusw *ps);
+void    ft_error(t_pusw *ps);
 
 //     **** list ****
 t_list  *new_node(int val);

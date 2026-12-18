@@ -2,18 +2,18 @@
 
 int main(int ac, char **av)
 {
-    t_pusw sw;
+    t_pusw ps;
     int set_idx = 0;
 
     if (ac < 2)
-        return (0);
-    ft_bzero(&sw, sizeof(t_pusw));
-    pars_flag(&sw, ac, av, &set_idx);
-    pars_numbers(&sw, ac, av, &set_idx);
-    set_index(&sw.a);
-    run_given_strat(&sw);
-    benchmark(&sw.bench);
-    list_clear(&sw.a);
-    list_clear(&sw.b);
+        return (-1);
+    ft_bzero(&ps, sizeof(t_pusw));
+    pars_flag(&ps, ac, av, &set_idx);
+    pars_numbers(&ps, ac, av, &set_idx);
+    set_index(&ps.a);
+    run_given_strat(&ps);
+    benchmark(&ps.bench);
+    list_clear(&ps.a);
+    list_clear(&ps.b);
     return (0);
 }

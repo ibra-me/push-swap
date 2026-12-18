@@ -6,7 +6,7 @@
 /*   By: ilachgar <ilachgar@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/11 08:55:27 by ilachgar          #+#    #+#             */
-/*   Updated: 2026/12/16 15:11:32 by ilachgar         ###   ########.fr       */
+/*   Updated: 2026/12/18 16:02:44 by ilachgar         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,7 +14,6 @@
 
 static void set_adaptive(t_pusw *ps)
 {
-    ps->bench.strat_name = "Adaptive";
     if (ps->bench.disorder < 0.2)
     {
         ps->bench.strat_name = "Adaptive / O(n^2)";
@@ -38,17 +37,17 @@ void    run_given_strat(t_pusw *ps)
     ps->bench.disorder = set_disorder(ps);
     if (ps->strat == 1)
     {
-        ps->bench.strat_name = "Simple";
+        ps->bench.strat_name = "Simple / O(n^2)";
         selection_sort(ps);
     }
     else if (ps->strat == 2)
     {
-        ps->bench.strat_name = "Medium";
+        ps->bench.strat_name = "Medium / O(n√n)";
         chunck_base_sort(ps);
     }
     else if (ps->strat == 3)
     {
-        ps->bench.strat_name = "Complex";
+        ps->bench.strat_name = "Complex / O(nlogn)";
         radix_lsd_sort(ps);
     }
     else
