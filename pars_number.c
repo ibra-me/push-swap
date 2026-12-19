@@ -6,7 +6,7 @@
 /*   By: ilachgar <ilachgar@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 09:38:04 by ilachgar          #+#    #+#             */
-/*   Updated: 2026/12/19 09:30:45 by ilachgar         ###   ########.fr       */
+/*   Updated: 2026/12/19 14:53:53 by ilachgar         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -57,7 +57,7 @@ static int     ft_atoi(const char *s, int *res)
     return(1); 
 }
 
-static int free_arr(char **arr, t_pusw *ps, int j)
+static int free_arr(char **arr)
 {
     int     i;
 
@@ -70,8 +70,6 @@ static int free_arr(char **arr, t_pusw *ps, int j)
         i++;
     }
     free(arr);
-    if (j == 1)
-        ft_error(ps);
     return(-1);
 }
 
@@ -85,16 +83,16 @@ int     pars_numbers(t_pusw *ps, int ac, char **av, int *set_index)
     {
         arr = ft_split(av[*set_index], ' ');
         if (!arr || !arr[0])
-            return (free_arr(arr, ps, 1));
+            return (free_arr(arr));
         i = 0;
         while (arr[i])
         {
             if (!ft_atoi(arr[i], &val) || is_dup(&ps -> a, val))
-                return (free_arr(arr, ps, 1));
+                return (free_arr(arr));
             list_add_bottom(&ps -> a, new_node(val));
             i++;
         }
-        free_arr(arr, ps, 0);
+        free_arr(arr);
         (*set_index)++;
     }
     return (0);

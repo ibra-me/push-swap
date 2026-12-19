@@ -6,7 +6,7 @@
 /*   By: ilachgar <ilachgar@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/09 08:55:52 by ilachgar          #+#    #+#             */
-/*   Updated: 2026/12/19 10:31:12 by ilachgar         ###   ########.fr       */
+/*   Updated: 2026/12/19 14:33:36 by ilachgar         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,56 +21,37 @@ static void counterfinal(t_bench *result,int i)
     else
         result->ra++;
 }
-void op_ra(t_pusw *pu, int print)
+void op_ra(t_pusw *ro, int print)
 {
-    t_list *temp;
-    t_list *last;
-
-    if (pu->a.size < 2)
+    if (ro->a.size < 2)
         return;
-    temp = pu->a.top;
-    last = pu->a.top->prev;
-    pu->a.top = temp->next;
-    temp->next = pu->a.top;
-    temp->prev = last;
-    last->next = temp;
-    pu->a.top->prev = temp;
+    ro->a.top = ro->a.top->next;
     if (print)
     {
-        counterfinal(&pu->bench,0);
+        counterfinal(&ro->bench,0);
         write(1, "ra\n",3);
     }
 }
-void op_rb(t_pusw *pu, int print)
+void op_rb(t_pusw *ro, int print)
 {
-    t_list *temp;
-    t_list *last;
-
-    if (pu->b.size < 2)
+    if (ro->b.size < 2)
         return;
-    
-    temp = pu->b.top;
-    last = pu->b.top->prev;
-    pu->b.top = temp->next;
-    temp->next = pu->b.top;
-    temp->prev = last;
-    last->next = temp;
-    pu->b.top->prev = temp;
+    ro->b.top = ro->b.top->next;
     if (print)
     {
-        counterfinal(&pu->bench,1);
+        counterfinal(&ro->bench,1);
         write(1, "rb\n",3);
     }
 }
-void op_rr(t_pusw *pu, int print)
+void op_rr(t_pusw *ro, int print)
 {
-    if (pu->a.size < 2 && pu->b.size < 2)
+    if (ro->a.size < 2 && ro->b.size < 2)
         return ;    
-    op_ra (pu, 0);
-    op_rb (pu, 0);
+    op_ra (ro, 0);
+    op_rb (ro, 0);
     if (print)
     {
-        counterfinal(&pu->bench,2);
-        write (1, "ss\n", 3);
+        counterfinal(&ro->bench,2);
+        write (1, "rr\n", 3);
     }
 }

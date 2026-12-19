@@ -6,7 +6,7 @@
 /*   By: ilachgar <ilachgar@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 18:05:00 by ilachgar          #+#    #+#             */
-/*   Updated: 2026/12/16 16:01:46 by ilachgar         ###   ########.fr       */
+/*   Updated: 2026/12/19 17:23:18 by ilachgar         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -64,9 +64,11 @@ void  chunck_base_sort(t_pusw *ps)
     int chunk;
     int i = 0;
     
+    if (is_sorted(&ps->a))
+        return ;
     k = sqrtversion(ps->a.size);
     chunk = k;
-    if (ps->a.size == 3 || ps->a.size == 5)
+    if (ps->a.size <= 5)
         return (sort_small(ps));
     while (ps->a.size != 0)
     {
