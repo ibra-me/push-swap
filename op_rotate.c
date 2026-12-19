@@ -6,7 +6,7 @@
 /*   By: ilachgar <ilachgar@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/09 08:55:52 by ilachgar          #+#    #+#             */
-/*   Updated: 2026/12/10 11:56:35 by ilachgar         ###   ########.fr       */
+/*   Updated: 2026/12/19 10:31:12 by ilachgar         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -64,26 +64,10 @@ void op_rb(t_pusw *pu, int print)
 }
 void op_rr(t_pusw *pu, int print)
 {
-     if (pu->a.size < 2 || pu->b.size < 2)
-    {
-        if (pu->a.size<2 && pu->b.size>=2)
-        {
-            op_rb(pu,0);
-            return;
-        }
-        else if (pu->b.size<2 && pu->a.size>=2)
-        {
-            op_ra(pu,0);
-            return;
-        }
-        else
-            return;
-    }
-    else
-    {
-        op_ra (pu, 0);
-        op_rb (pu, 0);
-    }
+    if (pu->a.size < 2 && pu->b.size < 2)
+        return ;    
+    op_ra (pu, 0);
+    op_rb (pu, 0);
     if (print)
     {
         counterfinal(&pu->bench,2);

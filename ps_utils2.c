@@ -6,7 +6,7 @@
 /*   By: ilachgar <ilachgar@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 09:18:45 by ilachgar          #+#    #+#             */
-/*   Updated: 2026/12/07 16:42:51 by ilachgar         ###   ########.fr       */
+/*   Updated: 2026/12/19 08:51:37 by ilachgar         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -82,7 +82,7 @@ char    **ft_split(const char *s, char c)
     
     if (!s)
         return (NULL);
-    arr =  malloc (sizeof(char *) *count_numbers(s, c) + 1);
+    arr =  malloc (sizeof(char *) * (count_numbers(s, c) + 1));
     if (!arr)
         return (NULL);
     i = 0;

@@ -6,7 +6,7 @@
 /*   By: ilachgar <ilachgar@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 09:19:12 by ilachgar          #+#    #+#             */
-/*   Updated: 2026/12/18 16:08:49 by ilachgar         ###   ########.fr       */
+/*   Updated: 2026/12/19 09:11:12 by ilachgar         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -65,3 +65,4 @@ void    list_clear(t_stack *s)
     s -> top = NULL;
     s -> size = 0;
 }
+
