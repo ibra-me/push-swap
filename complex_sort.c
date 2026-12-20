@@ -6,7 +6,7 @@
 /*   By: zbijigun <zbijigun@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 09:02:46 by ilachgar          #+#    #+#             */
-/*   Updated: 2026/12/17 17:19:39 by zbijigun         ###   ########.fr       */
+/*   Updated: 2026/12/18 15:51:51 by zbijigun         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -46,7 +46,7 @@ void	radix_lsd_sort(t_pusw *ps)
 	int	bit;
 	int	max_bits;
 	int	size;
-
+	
 	set_index(&ps->a);
 	if (is_sorted(&ps->a))
 		return ;
