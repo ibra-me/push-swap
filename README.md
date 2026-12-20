@@ -138,6 +138,7 @@ below 0.2       | simple        | O(n^2)
 |      500     |    30552  |    8417   |     6784    |
 
 ## Project structure
+
 ```bench
 |-`main.c`                                                              #Program entry point
 |-`pars_flag.c`, `pars_number.c`                                        #Parsing of flags  and numbers
@@ -150,6 +151,23 @@ below 0.2       | simple        | O(n^2)
 |- `ft_printf.c`                                                        #output functions
 |-`push_swap.h`                                                         #header file .
 ```
+## How Managed the Project
+
+We worked individually on the project. after completing each one of us the task on this project, we reviewed and compared our implementations to select the most efficient.
+
+### ilachgar:
+
+- parsing
+- complex_algorithm
+- simple_algorithm
+- push and swap operations.
+
+### zbijigun:
+
+- benchmark
+- medium_algorithm
+- simple_algorithm
+- reverse rotate opertations and reverse opertations 
 
 ## Resources
 
