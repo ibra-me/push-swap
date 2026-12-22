@@ -159,15 +159,20 @@ We worked individually on the project. after completing each one of us the task 
 
 - parsing
 - complex_algorithm
-- simple_algorithm
+- three_five
 - push and swap operations.
+- strategy
+- utils
 
 ### zbijigun:
 
 - benchmark
 - medium_algorithm
 - simple_algorithm
-- reverse rotate opertations and reverse opertations 
+- reverse rotate opertations and reverse opertations
+- disorder
+- ft_printf
+- list_manip
 
 ## Resources
 
