@@ -162,7 +162,9 @@ We worked individually on the project. after completing each one of us the task 
 - three_five
 - push and swap operations.
 - strategy
-- utils
+- ps_utils
+- ps_utils2
+- sort_utils
 
 ### zbijigun:
 
