@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   pars_number.c                                      :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: zbijigun <zbijigun@student.1337.ma>        +#+  +:+       +#+        */
+/*   By: ilachgar <ilachgar@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 09:38:04 by ilachgar          #+#    #+#             */
-/*   Updated: 2026/12/20 14:22:44 by zbijigun         ###   ########.fr       */
+/*   Updated: 2026/12/23 17:24:57 by ilachgar         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -39,10 +39,11 @@ static int	ft_atoi(const char *s, int *res)
 	i = 0;
 	if (s[i] == '+' || s[i] == '-')
 	{
-		if (s[i] == '-')
+		if (s[i++] == '-')
 			sign = -sign;
-		i++;
 	}
+	if (!s[i])
+		return (0);
 	n = 0;
 	while (s[i])
 	{
@@ -62,7 +63,7 @@ static int	free_arr(char **arr)
 	int	i;
 
 	if (!arr)
-		return (0);
+		return (-1);
 	i = 0;
 	while (arr[i])
 	{
@@ -78,6 +79,7 @@ int	pars_numbers(t_pusw *ps, int ac, char **av, int *set_index)
 	char	**arr;
 	int		val;
 	int		i;
+	t_list	*node;
 
 	while (*set_index < ac)
 	{
@@ -89,7 +91,10 @@ int	pars_numbers(t_pusw *ps, int ac, char **av, int *set_index)
 		{
 			if (!ft_atoi(arr[i], &val) || is_dup(&ps->a, val))
 				return (free_arr(arr));
-			list_add_bottom(&ps->a, new_node(val));
+			node = new_node(val);
+			if (!node)
+				return (free_arr(arr));
+			list_add_bottom(&ps->a, node);
 			i++;
 		}
 		free_arr(arr);

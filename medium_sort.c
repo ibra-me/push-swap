@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   medium_sort.c                                      :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: zbijigun <zbijigun@student.1337.ma>        +#+  +:+       +#+        */
+/*   By: ilachgar <ilachgar@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 18:05:00 by zbijigun          #+#    #+#             */
-/*   Updated: 2026/12/20 14:24:58 by zbijigun         ###   ########.fr       */
+/*   Updated: 2026/12/23 17:35:02 by ilachgar         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -64,25 +64,23 @@ void	chunck_base_sort(t_pusw *ps)
 {
 	int	k;
 	int	chunk;
-	int	i;
 
-	i = 0;
 	if (is_sorted(&ps->a))
 		return ;
 	k = sqrtversion(ps->a.size);
 	chunk = k;
 	if (ps->a.size <= 5)
-		return (sort_small(ps));
+	{
+		sort_small(ps);
+		return ;
+	}
 	while (ps->a.size != 0)
 	{
 		if (ps->a.top->index < k)
-		{
-			i++;
 			op_pb(ps, 1);
-		}
 		else if (ps->a.top->index >= k)
 			op_ra(ps, 1);
-		if (i == k)
+		if (ps->b.size == k)
 			k += chunk;
 	}
 	send_backnumeros(ps);

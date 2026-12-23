@@ -6,7 +6,7 @@
 /*   By: zbijigun <zbijigun@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 09:18:51 by ilachgar          #+#    #+#             */
-/*   Updated: 2026/12/20 14:23:00 by zbijigun         ###   ########.fr       */
+/*   Updated: 2026/12/23 09:43:38 by ilachgar         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -56,6 +56,6 @@ void	ft_error(t_pusw *ps)
 		list_clear(&ps->a);
 		list_clear(&ps->b);
 	}
-	write(2, "Error\n", 7);
+	write(2, "Error\n", 6);
 	exit(1);
 }

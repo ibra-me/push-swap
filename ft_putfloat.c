@@ -6,7 +6,7 @@
 /*   By: zbijigun <zbijigun@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/12 09:12:38 by ilachgar          #+#    #+#             */
-/*   Updated: 2026/12/20 14:22:12 by zbijigun         ###   ########.fr       */
+/*   Updated: 2026/12/23 09:37:27 by ilachgar         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,20 +14,27 @@
 
 int	ft_putfloat(double nbr, int fd)
 {
-	long	integer;
-	long	decimal;
-	int		count;
+	int	count;
+	int	ret;
 
 	count = 0;
+	ret = 0;
 	nbr = nbr * 100;
-	integer = (long) nbr / 100;
-	decimal = (long) nbr % 100;
-	count += ft_putnbr(integer, fd);
-	count += ft_putchar('.', fd);
-	if (decimal < 10)
+	ret = ft_putnbr((long) nbr / 100, fd);
+	if (ret == -1)
+		return (-1);
+	count += ret;
+	if (ft_putchar('.', fd) == -1)
+		return (-1);
+	count++;
+	if ((long) nbr % 100 < 10)
 	{
-		count += ft_putchar('0', fd);
+		if (ft_putchar('0', fd) == -1)
+			return (-1);
 	}
-	count += ft_putnbr(decimal, fd);
+	ret = ft_putnbr((long) nbr % 100, fd);
+	if (ret == -1)
+		return (-1);
+	count += ret;
 	return (count);
 }

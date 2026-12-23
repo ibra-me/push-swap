@@ -153,8 +153,6 @@ below 0.2       | simple        | O(n^2)
 ```
 ## How Managed the Project
 
-We worked individually on the project. after completing each one of us the task on this project, we reviewed and compared our implementations to select the most efficient.
-
 ### ilachgar:
 
 - parsing
