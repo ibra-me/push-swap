@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   simple_sort.c                                      :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: zbijigun <zbijigun@student.1337.ma>        +#+  +:+       +#+        */
+/*   By: ilachgar <ilachgar@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/09 12:07:45 by ilachgar          #+#    #+#             */
-/*   Updated: 2026/12/20 14:23:15 by zbijigun         ###   ########.fr       */
+/*   Updated: 2026/12/23 17:37:22 by ilachgar         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,7 +18,7 @@ void	selection_sort(t_pusw *ps)
 
 	if (is_sorted(&ps->a))
 		return ;
-	if (ps->a.size == 3)
+	if (ps->a.size <= 3)
 	{
 		size_three(ps);
 		return ;
