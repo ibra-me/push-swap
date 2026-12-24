@@ -1,55 +1,12 @@
-<<<<<<< HEAD
-#include "push_swap.h"
-#include <stdio.h>
-
-void    print_list(t_stack *s)
-{
-    t_list  *curr;
-    int     i;
-
-    curr = s -> top; 
-    i = 0;
-    while (i < s -> size)
-    {
-        printf ("value = %d | index = %d | next = %d | prev = %d || size = %d\n", curr -> value, curr -> index, curr -> next -> value, curr -> prev -> value, s -> size);
-        curr = curr -> next;
-        i++;
-    }
-}
-
-int main()
-{
-    t_pusw sw;
-
-    sw.a.top = NULL;
-    sw.a.size = 0;
-    sw.b.top = NULL;
-    sw.b.size = 0;
-    list_add_bottom(&sw.a, new_node(-1));
-    list_add_bottom(&sw.a, new_node(-2));
-    list_add_bottom(&sw.a, new_node(-3));
-    list_add_bottom(&sw.b, new_node(1));
-    list_add_bottom(&sw.b, new_node(2));
-    list_add_bottom(&sw.b, new_node(3));
-    op_pa(&sw, 1);
-    print_list(&sw.a);
-    printf("\n");
-    // op_pb(&sw, 1);
-    print_list(&sw.b);
-    list_clear(&sw.a);
-    list_clear(&sw.b);
-    return (0);
-}
-=======
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
 /*   main.c                                             :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: zbijigun <zbijigun@student.1337.ma>        +#+  +:+       +#+        */
+/*   By: ilachgar <ilachgar@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/20 13:14:39 by ilachgar          #+#    #+#             */
-/*   Updated: 2026/12/23 09:38:57 by ilachgar         ###   ########.fr       */
+/*   Updated: 2026/12/23 18:14:04 by ilachgar         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -75,4 +32,3 @@ int	main(int ac, char **av)
 	list_clear(&ps.b);
 	return (0);
 }
->>>>>>> ibra

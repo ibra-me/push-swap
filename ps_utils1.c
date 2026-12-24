@@ -1,32 +1,12 @@
-<<<<<<< HEAD
-#include "push_swap.h"
-
-int     ft_strcmp(const char *s1, const char *s2)
-{
-    int     i;
-
-    i = 0;
-    while (s1[i] == s2[i] && s2[i])
-    {
-        if (s1[i] != s2[i])
-            break;   
-        i++
-    }
-    if (s1[i] == s2[i])
-        return(0);
-    return (s1[i] - s2[i]);
-}
-
-=======
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
 /*   ps_utils1.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: zbijigun <zbijigun@student.1337.ma>        +#+  +:+       +#+        */
+/*   By: ilachgar <ilachgar@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 09:18:51 by ilachgar          #+#    #+#             */
-/*   Updated: 2026/12/23 09:43:38 by ilachgar         ###   ########.fr       */
+/*   Updated: 2026/12/24 11:08:57 by ilachgar         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -79,4 +59,3 @@ void	ft_error(t_pusw *ps)
 	write(2, "Error\n", 6);
 	exit(1);
 }
->>>>>>> ibra
