@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   op_push.c                                          :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: ilachgar <ilachgar@student.1337.ma>        +#+  +:+       +#+        */
+/*   By: zbijigun <zbijigun@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 09:19:02 by ilachgar          #+#    #+#             */
-/*   Updated: 2026/12/24 11:08:39 by ilachgar         ###   ########.fr       */
+/*   Updated: 2026/12/24 11:43:10 by zbijigun         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -79,3 +79,4 @@ void	op_pb(t_pusw *pu, int print)
 		write(1, "pb\n", 3);
 	}
 }
+//
