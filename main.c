@@ -6,7 +6,7 @@
 /*   By: ilachgar <ilachgar@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/20 13:14:39 by ilachgar          #+#    #+#             */
-/*   Updated: 2026/12/23 18:14:04 by ilachgar         ###   ########.fr       */
+/*   Updated: 2026/12/24 11:24:12 by ilachgar         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -25,6 +25,8 @@ int	main(int ac, char **av)
 		ft_error(&ps);
 	if (pars_numbers(&ps, ac, av, &set_idx) < 0)
 		ft_error(&ps);
+	if (ps.a.size == 0)
+		return (0);
 	set_index(&ps.a);
 	run_given_strat(&ps);
 	benchmark(&ps.bench);
